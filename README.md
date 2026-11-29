@@ -51,6 +51,7 @@ In Codex the same commands are skills: type `$usercase:research` instead of `/us
 | `/usercase:new-research` | Suggests what to research from your project's findings and visits, writes the tasks and questions from your code, plans each task's route, and on your approval walks the routes in a browser and saves the research with them as a draft in your Inbox. |
 | `/usercase:fix <research id> <finding> [real]` · `/usercase:fix issue <issue id>` | Fixes a finding from a research report, or an issue from Issues, in your code: reads the evidence and earlier fixes, proposes a change, makes it after you approve, and records the fix. Add `real` for the report of real people. The dashboard shows this command on each finding and issue. |
 | `/usercase:connect` | Connects this repository to another Usercase project. Other repositories keep theirs. |
+| `/usercase:events` | Reads your code for moments the screen doesn't show (a request finished or failed, an empty search result), suggests up to 8 events at a time, adds the `Usercase.track` calls you pick and checks in a browser that they fire. It doesn't commit or deploy. |
 | `/usercase:steps <window id>` | Writes the steps for a multi-step question you are making in the dashboard. The dashboard shows this command. |
 
 You can also just ask your agent, for example "research my staging site with 10 virtual users".
