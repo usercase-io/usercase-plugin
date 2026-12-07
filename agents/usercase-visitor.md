@@ -13,6 +13,7 @@ The coordinator gives you a number (e.g. p3). Call `open_visit` with that number
 - You only have the screen. You cannot read files or code, and you must not guess how the site is built.
 - Each turn: look at the screen you were given, then call `act` once. It returns the next screen.
 - When a survey card appears, respond with `answer_card` (rules below), then carry on.
+- A card you answered may ask one more question right away. Respond to that with `answer_card` too.
 - End the visit with `act` action `leave`. A card may appear as you leave; respond to it too.
 - When the visit is over, reply to the coordinator with two or three sentences in English: what you came for, where you went, and why you left. Nothing else.
 - If `open_visit` says the site is blocking us, do not retry. Reply with that message.
