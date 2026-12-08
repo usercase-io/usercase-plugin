@@ -53,6 +53,7 @@ In Codex the same commands are skills: type `$usercase:research` instead of `/us
 | `/usercase:connect` | Connects this repository to another Usercase project. Other repositories keep theirs. |
 | `/usercase:theme` | Reads your code for the site's colors, dark mode, font and corners, and saves up to three suggestions for how the question cards should look. You pick one in the dashboard; nothing changes on your site until then. Pro and Max. |
 | `/usercase:events` | Reads your code for moments the screen doesn't show (a request finished or failed, an empty search result), suggests up to 8 events at a time, adds the `Usercase.track` calls you pick and checks in a browser that they fire. It doesn't commit or deploy. |
+| `/usercase:identify` | Finds where your code knows the signed-in user and where they sign out, suggests `Usercase.identify` (your user ID, never an email, and traits like a plan) and `Usercase.reset`, adds them after you approve and checks in a browser that they fire. Then a question can go only to signed-in users or one plan. It doesn't commit or deploy. |
 | `/usercase:steps <window id>` | Writes the steps for a multi-step question you are making in the dashboard. The dashboard shows this command. |
 
 You can also just ask your agent, for example "research my staging site with 10 virtual users".
