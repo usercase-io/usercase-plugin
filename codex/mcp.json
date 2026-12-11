@@ -5,7 +5,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@usercase/mcp@0.2.33"
+        "@usercase/mcp@0.2.34"
       ],
       "env": {
         "USERCASE_CLIENT": "codex"
