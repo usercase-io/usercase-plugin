@@ -22,7 +22,8 @@ This plugin works in **Claude Code** and **Codex** on your computer. It starts a
 In Claude Code:
 
 ```
-/plugin install usercase --marketplace usercase-io/usercase-plugin
+/plugin marketplace add usercase-io/usercase-plugin
+/plugin install usercase@usercase
 ```
 
 In Codex:
